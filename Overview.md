@@ -1,0 +1,1 @@
+Nicobar is a dynamic script module loading framework for Java, providing powerful isolation capabilities based on JBoss Modules. 
