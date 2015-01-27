@@ -13,4 +13,4 @@
 * "Archive Repositories":https://github.com/Netflix/Nicobar/wiki/Archive-Repositories
 * "Script Executors":https://github.com/Netflix/Nicobar/wiki/Script-Executors
 * "Manager and Explorer":https://github.com/Netflix/Nicobar/wiki/Manager-and-Explorer
-* "Future Directions"
+* "Future Directions"::https://github.com/Netflix/Nicobar/wiki/Future-Directions
