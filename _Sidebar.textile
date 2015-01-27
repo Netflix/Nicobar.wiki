@@ -2,9 +2,9 @@
 * "How it Works":https://github.com/Netflix/Nicobar/wiki/How-it-Works
 ** "Script Module Loader":https://github.com/Netflix/Nicobar/wiki/How-it-Works#script-module-loader
 ** "Script Archives":https://github.com/Netflix/Nicobar/wiki/How-it-Works#script-archives
-** "Script Compiler Plugins":https://github.com/Netflix/Nicobar/wiki/How-it-Works#
-** "Script Module Spec":https://github.com/Netflix/Nicobar/wiki/How-it-Works#
-** "Script Modules":https://github.com/Netflix/Nicobar/wiki/How-it-Works#
+** "Script Compiler Plugins":https://github.com/Netflix/Nicobar/wiki/How-it-Works#script-compiler-plugins
+** "Script Module Spec":https://github.com/Netflix/Nicobar/wiki/How-it-Works#script-module-spec
+** "Script Modules":https://github.com/Netflix/Nicobar/wiki/How-it-Works#script-modules
 * "Putting it all together":https://github.com/Netflix/Nicobar/wiki/Putting-it-all-together
 * "Hot swapping modules":https://github.com/Netflix/Nicobar/wiki/Hot-swapping-modules
 * "Language Support":https://github.com/Netflix/Nicobar/wiki/Language-Support
