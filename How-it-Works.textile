@@ -10,6 +10,10 @@ Queried script modules provide access to the compiled classes within the module.
 
 h2. Script Archives
 
+The script archive is equivalent to the source of a script module. It is a binary bundle containing script source and resource files, as well as optional metadata (the "ScriptModuleSpec":https://github.com/Netflix/Nicobar/wiki/Script-Module-Spec) describing how to create a module out of the archive. Script archives can contain mixed-language sources - i.e. if the author chooses to, different classes could be authored in a different JVM language as long as the ScriptModuleSpec describes the language compiler plugins that must process the archive. 
+
+Script archives can also contain compiled .class files, which would be faithfully loaded into the runtime module's class loader.
+
 h2. Script Compiler Plugins
 
 h2. Script Module Spec
