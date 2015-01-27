@@ -1,9 +1,20 @@
 The following sections describe the various abstractions that you will work with when using Nicobar.
 
-* "Script Module Loader":https://github.com/Netflix/Nicobar/wiki/Script-Module-Loader
-* "Script Archives":https://github.com/Netflix/Nicobar/wiki/Script-Archives
-* "Script Compiler Plugins":https://github.com/Netflix/Nicobar/wiki/Script-Compiler-Plugins
-* "Script Module Spec":https://github.com/Netflix/Nicobar/wiki/Script-Module-Spec
-* "Script Modules":https://github.com/Netflix/Nicobar/wiki/Script-Module
+h2(#A1). Script Module Loader
+
+At the core of Nicobar is the "ScriptModuleLoader":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/module/ScriptModuleLoader.html. The module loader holds the runtime graph of loaded modules, and their interdependencies expressed as edges between the nodes in the graph. It provides the central runtime API for compiling, loading and serving script modules. Compiling and loading a script module is performed through the insertion of a "Script Archive":https://github.com/Netflix/Nicobar/wiki/Script-Archives that result in a new "Script Module":https://github.com/Netflix/Nicobar/wiki/Script-Modules being added to the graph, or an existing one becoming replaced. 
+
+The module loader can be queried at any time for loaded modules via a "ModuleId":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/ModuleId.html which represents a unique module in the system. ModuleIds are a simple abstraction over a module name and a unique version number. 
+
+Queried script modules provide access to the compiled classes within the module. These classes can be further introspected, and methods on them exercised.
+
+h2(#A2). Script Archives
+
+h2(#A3). Script Compiler Plugins
+
+h2(#A4). Script Module Spec
+
+h2(#A5). Script Modules
+
 
 "Putting it all Together":https://github.com/Netflix/Nicobar/wiki/Putting-it-all-together describes how all these abstractions work together.
