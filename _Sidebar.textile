@@ -1,4 +1,4 @@
-* "Introduction":https://github.com/Netflix/Nicobar/wiki/Introduction
+* "Home":https://github.com/Netflix/Nicobar/wiki/Home
 * "How it Works":https://github.com/Netflix/Nicobar/wiki/How-it-Works
 * "Script Module Loader":https://github.com/Netflix/Nicobar/wiki/Script-Module-Loader
 ** "Script Archives":https://github.com/Netflix/Nicobar/wiki/Script-Archives
