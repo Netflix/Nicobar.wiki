@@ -1,0 +1,29 @@
+h2. Introduction
+
+Nicobar is a dynamic scripting framework for Java, powered by a module loading system that uses Java classloaders to isolate modules from one other, as well as to establish interdependencies with. Such a framework adds the ability to inject code dynamically into a JVM, without requiring a JVM restart, and thus is suited for deploying business logic that comes from varied sources, and/or changes unpredictably.
+
+h2. Motivating Use Cases
+
+Nicobar evolved out of API platform work at Netflix, designed to support hundreds of endpoints deployed by diverse UI teams. Each endpoint serves custom UI responses to device specific page rendering needs. UI engineers across various teams have the ability to create, deploy and evolve these endpoints independently. The Netflix API container dynamically loads all these endpoints onto a single JVM using Nicobar module loader technology, thus enabling UI teams to innovate and deploy their endpoints at their own velocities, and decoupled from the Netflix API containers deployments. The following links provide more context around the Netflix API platform, and the benefits of using dynamic scripting technology:
+
+"The Netflix Dynamic Scripting Platform":http://techblog.netflix.com/2014/03/the-netflix-dynamic-scripting-platform.html
+"Optimizing the Netflix API":http://techblog.netflix.com/2013/01/optimizing-netflix-api.html
+
+We also found other motivating use cases within Netflix, such as:
+
+* "routing filters in Zuul":https://github.com/Netflix/zuul/wiki/How-it-Works, the Netflix front door app
+* Viewing history service device blob processing
+* Customer messaging service rule processing
+
+h2. Goals
+
+Nicobar was created with the following goals in mind
+
+* To provide a standalone, reusable scripting library that is customizable and extensible for a variety of use cases. 
+* Must have the ability to sandbox scripts from one another
+* Must have the ability to express interdependencies between script modules, thus supporting shared script modules
+* Must be polyglot (support multiple JVM scripting languages)
+
+h2. Naming
+
+Nicobar refers to a remote, archipelagic island chain in the Eastern Indian Ocean. Its a UNESCO World Biosphere Reserve, and like many other remote volcanic islands, it has rich biodiversity, and various endemic species are found here. Taken together with the surrounding Andaman group of islands, six different human tribes occupy these islands, each with its own spoke language. We felt that these isolated islands, evolving independently are a good metaphor for the polyglot, modular runtime framework we were setting out to build. 
