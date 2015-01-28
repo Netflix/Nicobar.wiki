@@ -17,6 +17,6 @@
 * "Language Support":https://github.com/Netflix/Nicobar/wiki/Language-Support
 ** "Groovy 2":https://github.com/Netflix/Nicobar/wiki/Groovy2
 ** "Javascript":https://github.com/Netflix/Nicobar/wiki/Javascript
-** "Utilities":https://github.com/Netflix/Nicobar/wiki/Utilities
+* "Utilities":https://github.com/Netflix/Nicobar/wiki/Utilities
 * "javadocs":http://netflix.github.io/Nicobar/javadoc/index.html
 * "Related Work"::https://github.com/Netflix/Nicobar/wiki/Related-Work
