@@ -1,0 +1,1 @@
+An "ArchiveRepository":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/persistence/ArchiveRepository.html is a collection of `ScriptArchive`s.
