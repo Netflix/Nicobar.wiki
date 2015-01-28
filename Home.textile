@@ -15,6 +15,8 @@ We also found other motivating use cases within Netflix, such as:
 * Viewing history service device blob processing
 * Customer messaging service rule processing
 
+Pluggable modules are also useful in low impact instrumentation and tracing scenarios. Using Nicobar, one could have an instrumented and un-instrumented version of a module, and choose to use the instrumented version when sampling, or debugging, and use the un-instrumented fast version of the module in the happy path.
+
 h2. Goals
 
 Nicobar was created with the following goals in mind
