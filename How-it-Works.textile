@@ -38,11 +38,7 @@ ScriptModuleSpecs can be described in code, or via static files that are present
 
 h2. Script Modules
 
-A "ScriptModule":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/module/ScriptModule.html is the final realization of a script archive in the runtime. Each script module represents a node in the module graph, and has a unique "ModuleId":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/ModuleId.html. Under the hood, a script module is backed by a "JBoss Module":https://github.com/jboss-modules/jboss-modules/blob/master/src/main/java/org/jboss/modules/Module.java and a "JBoss ModuleSpec":https://github.com/jboss-modules/jboss-modules/blob/master/src/main/java/org/jboss/modules/ModuleSpec.java created out of a ScriptModuleSpec and other runtime parameters.
+A "ScriptModule":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/module/ScriptModule.html is the final realization of a script archive in the runtime. Each script module represents a node in the module graph, and has a unique "ModuleId":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/ModuleId.html. Under the hood, a script module is backed by a "JBoss Module":https://github.com/jboss-modules/jboss-modules/blob/master/src/main/java/org/jboss/modules/Module.java and a "JBoss ModuleSpec":https://github.com/jboss-modules/jboss-modules/blob/master/src/main/java/org/jboss/modules/ModuleSpec.java created out of a ScriptModuleSpec and other runtime parameters. JBoss modules are powerful extensions to basic Java classloaders, and JBossModuleClassloaders are special classloaders with multiple parents, and package filters applied to incoming and outgoing edges. See the "Module Dependencies":https://github.com/Netflix/Nicobar/wiki/Application-Integration#module-dependencies and "Module Visibility":https://github.com/Netflix/Nicobar/wiki/Application-Integration#module-visibility sections for more information.
 
 A ScriptModule provides an interface to retrieve the list of classes held inside the module. These classes can be instantiated, and methods executed on the instances, thereby executing the script module.
 
-
-
-
-The next section, "Putting it all Together":https://github.com/Netflix/Nicobar/wiki/Putting-it-all-together describes how all these abstractions work together.
