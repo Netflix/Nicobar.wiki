@@ -18,9 +18,24 @@ Nicobar comes out of the box with three kinds of script archives: A "SingleFileS
 
 h2. Script Compiler Plugins
 
-The 
+Script module loaders are created with special nodes, which contain the "ScriptCompilerPlugin":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/plugin/ScriptCompilerPlugin.html (the language compiler interface, and a set of resources that provide the language runtime). Correspondingly, every script archive declares a list of script language compilers which must be used to process the archive. The script module loader will run the archive iteratively through the declared list, and each language plugin will transform source into .class files that are loaded into the module constructed for the archive by the script module loader.
+
+Thus to extend Nicobar to support new languages, new ScriptCompilerPlugins must be implemented.
 
 h2. Script Module Spec
+
+The "ScriptModuleSpec":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/ScriptModuleSpec.html represents the Module descriptor for a script archive. The following metadata is described by a module spec:
+
+* Module ID
+* Custom metadata (map of string to object)
+* Module dependencies - a list of module IDs that this module is dependent on
+* Compiler Plugin IDs - a list of compiler plugins that must process this archive
+* App Import Filter Paths - A list of java package paths that must be allowed into the module from the application classpath
+* Module Import Filter Paths - A list of java package paths that must be allowed into the module from the modules it depends on
+* Module Export Filter Paths - A list of java package paths that must be allowed out of this module to other dependent modules
+
+ScriptModuleSpecs can be described in code, or via static files that are present within or outside of a ScriptArchive. The default serialized format for a module specification is JSON, though other formats can be supported in an extensible way. 
+
 
 h2. Script Modules
 
