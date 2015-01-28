@@ -7,9 +7,9 @@
 ** "Script Module Spec":https://github.com/Netflix/Nicobar/wiki/How-it-Works#script-module-spec
 ** "Script Modules":https://github.com/Netflix/Nicobar/wiki/How-it-Works#script-modules
 * "Archive Repositories":https://github.com/Netflix/Nicobar/wiki/Archive-Repositories
-* "Putting it all together":https://github.com/Netflix/Nicobar/wiki/Putting-it-all-together
 * "Script Executors":https://github.com/Netflix/Nicobar/wiki/Script-Executors
 * "Manager and Explorer":https://github.com/Netflix/Nicobar/wiki/Manager-and-Explorer
+* "Putting it all together":https://github.com/Netflix/Nicobar/wiki/Putting-it-all-together
 * "Application Integration":https://github.com/Netflix/Nicobar/wiki/Application-Integration
 ** "Module Dependencies":https://github.com/Netflix/Nicobar/wiki/Application-Integration#module-dependencies
 ** "Module Visibility":https://github.com/Netflix/Nicobar/wiki/Application-Integration#module-visibility
