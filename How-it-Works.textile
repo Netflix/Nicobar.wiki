@@ -10,11 +10,15 @@ Queried script modules provide access to the compiled classes within the module.
 
 h2. Script Archives
 
-The script archive is equivalent to the source of a script module. It is a binary bundle containing script source and resource files, as well as optional metadata (the "ScriptModuleSpec":https://github.com/Netflix/Nicobar/wiki/Script-Module-Spec) describing how to create a module out of the archive. Script archives can contain mixed-language sources - i.e. if the author chooses to, different classes could be authored in a different JVM language as long as the ScriptModuleSpec describes the language compiler plugins that must process the archive. 
+The "ScriptArchive":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/ScriptArchive.html is equivalent to the source for an executable script module. The script archive is an abstraction representing the script source and resource files, as well as optional metadata (aka the "ScriptModuleSpec":https://github.com/Netflix/Nicobar/wiki/Script-Module-Spec) that describes how to create a module out of the archive. Script archives can contain mixed-language sources - i.e. if the author chooses to, different classes could be authored in a different JVM language as long as the ScriptModuleSpec describes the language compiler plugins that must process the archive. 
 
 Script archives can also contain compiled .class files, which would be faithfully loaded into the runtime module's class loader.
 
+Nicobar comes out of the box with three kinds of script archives: A "SingleFileScriptArchive":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/SingleFileScriptArchive.html which can be pointed to a single source file on the system, a "PathScriptArchive":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/PathScriptArchive.html which is a directory containing script resources, and a "JarScriptArchive":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/JarScriptArchive.html which is a jar file containing script resources, can be created fro
+
 h2. Script Compiler Plugins
+
+The 
 
 h2. Script Module Spec
 
