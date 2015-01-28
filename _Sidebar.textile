@@ -11,6 +11,7 @@
 * "Script Executors":https://github.com/Netflix/Nicobar/wiki/Script-Executors
 * "Manager and Explorer":https://github.com/Netflix/Nicobar/wiki/Manager-and-Explorer
 * "Application Integration":https://github.com/Netflix/Nicobar/wiki/Application-Integration
+** "Module Dependencies":https://github.com/Netflix/Nicobar/wiki/Application-Integration#module-dependencies
 ** "Module Visibility":https://github.com/Netflix/Nicobar/wiki/Application-Integration#module-visibility
 ** "Hot swapping modules":https://github.com/Netflix/Nicobar/wiki/Application-Integration#hot-swapping-modules
 * "Language Support":https://github.com/Netflix/Nicobar/wiki/Language-Support
