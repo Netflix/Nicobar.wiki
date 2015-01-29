@@ -1,0 +1,16 @@
+Nicobar comes bundled with "Pytheas":https://github.com/Netflix/pytheas based web-framework and REST API for doing management, and query operations on one or more @ArchiveRepository@ resources. 
+
+The following endpoints are supported under the resource root: @/scriptmanager@
+
+| *HTTP METHOD* | *Endpoint* |  *Purpose* |
+| GET | / | List all repositories |
+| GET | /repositorysummaries | List all repository summaries. See "RepositorySummary":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/persistence/RepositorySummary.html |
+| GET | /archivesummaries | List a summary of archives from all repositories. See "ArchiveSummary": http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/persistence/ArchiveSummary.html |
+| GET | /{repositoryId} | List the contents of the specified repository |
+| GET | /{repositoryId}/summary | List a summary of the specified repository |
+| GET | /{repositoryId}/archivesummary | List summaries of archives in the specified repository |
+| DELETE | /{repositoryId}/{moduleId} | Delete archive specified by the module ID |
+| POST | /{repositoryId} | Put or update an archive in the repository. The POST body form should contain a parameter @moduleSpec@ containing the module spec file in JSON format. The parameter @archiveJar@ specifies an actual archive jar. |
+
+
+See the @nicobar-manager@ project for more details.
