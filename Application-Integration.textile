@@ -1,0 +1,19 @@
+h2. Module Dependencies
+
+Nicobar can express complex dependencies between modules. Traditional java classloaders are designed to have only one parent, and this makes it hard to model shared modules. Here is a typical java classloader hierarchy.
+
+!https://github.com/Netflix/Nicobar/wiki/images/Java_classloader_hierarchy.png!
+
+Given the limitations of traditional java classloaders, classloader @D@ and @E@ cannot share the classes in classloader @B@ (at-least not without duplicating classloaders and flattening the dependency graph). 
+
+As described in the "Script Modules":https://github.com/Netflix/Nicobar/wiki/How-it-Works#script-modules section, Nicobar modules are backed by classloaders that can have multiple parents. This allows creation of classloader dependency graphs that allow shared modules. 
+
+!https://github.com/Netflix/Nicobar/wiki/images/Nicobar_classloader_hierarchy.png!
+
+h2. Module Visibility
+
+In addition, script modules have powerful filtering capabilities to the set of packages imported from parents, and the set of packages exported from the module to dependents. 
+
+!https://github.com/Netflix/Nicobar/wiki/images/Module_dependencies.png!
+
+h2. Hot swapping modules
