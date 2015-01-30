@@ -12,8 +12,14 @@ As described in the "Script Modules":https://github.com/Netflix/Nicobar/wiki/How
 
 h2. Module Visibility
 
-In addition, script modules have powerful filtering capabilities to the set of packages imported from parents, and the set of packages exported from the module to dependents. 
+In addition, script modules have powerful filtering capabilities to the set of packages imported from parents, and the set of packages exported from the module to dependents. By default, every module imports all packages from its parents, and exports all packages from itself, and its parents (transitive dependencies). 
 
 !https://github.com/Netflix/Nicobar/wiki/images/Module_dependencies.png!
+
+As the application integrator, if you want to sandbox modules from each other, you can override a module's @ScriptModuleSpec@ to provide a specific set of import and export paths, or an empty set to prevent anything from being imported or exported. For more information, see "ScriptModuleSpec.getModuleImportFilterPaths()":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/ScriptModuleSpec.html#getModuleImportFilterPaths() and "ScriptModuleSpec.getModuleExportFilterPaths()":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/ScriptModuleSpec.html#getModuleExportFilterPaths(). 
+
+Nicobar by default adds a dependency edge from a module, to all of its compiler plugins, so that the dependent module gets access to the language runtime, both during compilation and during execution.
+
+A default dependency is also added to application's classloader, filtering the dependency edge to a specific set of application packages, which are provided to the @ScriptModuleLoader@ as it is being built. For more information see, "ScriptModuleLoader.Builder.addAppPackages()":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/module/ScriptModuleLoader.Builder.html#addAppPackages(java.util.Set)
 
 h2. Hot swapping modules
