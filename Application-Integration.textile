@@ -23,3 +23,5 @@ Nicobar by default adds a dependency edge from a module, to all of its compiler 
 A default dependency is also added to application's classloader, filtering the dependency edge to a specific set of application packages, which are provided to the @ScriptModuleLoader@ as it is being built. For more information see, "ScriptModuleLoader.Builder.addAppPackages()":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/module/ScriptModuleLoader.Builder.html#addAppPackages(java.util.Set)
 
 h2. Hot swapping modules
+
+Nicobar modules can be hot-swapped. Thus, behavior of named modules can be easily changed at runtime. Modules updated in place, are relinked with other classloaders in the graph, and thus hot-swapped seamlessly.
