@@ -28,4 +28,4 @@ Nicobar was created with the following goals in mind
 
 h2. Naming
 
-Nicobar refers to a remote, archipelagic island chain in the Eastern Indian Ocean. Its a UNESCO World Biosphere Reserve, and like many other remote volcanic islands, it has rich biodiversity, and various endemic species are found here. Taken together with the surrounding Andaman group of islands, six different human tribes occupy these islands, each with its own spoke language. We felt that these isolated islands, evolving independently are a good metaphor for the polyglot, modular runtime framework we were setting out to build. 
+Nicobar refers to a remote, archipelagic island chain in the Eastern Indian Ocean. It is a UNESCO World Biosphere Reserve, and like many other remote volcanic islands, it has rich biodiversity, and various endemic species are found here. Taken together with the surrounding Andaman group of islands, six different human tribes occupy these islands, each with its own spoken language. We felt that these isolated islands, evolving independently are a good metaphor for the polyglot, modular runtime framework we were setting out to build. 
