@@ -18,7 +18,7 @@ Nicobar comes out of the box with three kinds of script archives: A "SingleFileS
 
 h2. Script Compiler Plugins
 
-Script module loaders are created with special nodes, which contain the "ScriptCompilerPlugin":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/plugin/ScriptCompilerPlugin.html (the language compiler interface, and a set of resources that provide the language runtime). Correspondingly, every script archive declares a list of script language compilers which must be used to process the archive. The script module loader will run the archive iteratively through the declared list, and each language plugin will transform source into .class files that are loaded into the module constructed for the archive by the script module loader.
+Nicobar module graphs are created with special vertices, which contain the "ScriptCompilerPlugin":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/plugin/ScriptCompilerPlugin.html (the language compiler interface, and a set of resources that provide the language runtime). An edge is added from a script module to a language plugin node, so that the language runtime is available to the script module. Correspondingly, every script archive declares a list of script language compilers which must be used to process the archive. The script module loader will run the archive iteratively through the declared list, and each language plugin will transform source into .class files that are loaded into the module constructed for the archive by the script module loader.
 
 Thus to extend Nicobar to support new languages, new ScriptCompilerPlugins must be implemented.
 
