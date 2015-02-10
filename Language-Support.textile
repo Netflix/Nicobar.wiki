@@ -1,0 +1,33 @@
+Nicobar supports "Groovy 2":http://groovy.codehaus.org/ out of the box, with the language plugin provided by the @nicobar-groovy2@ subproject. 
+
+```java
+
+public void setupModuleLoader() {
+    // configure Groovy plugin
+    ScriptCompilerPluginSpec compilerSpec = new ScriptCompilerPluginSpec.Builder(GROOVY2_PLUGIN_ID) 
+                .addRuntimeResource(getGroovyRuntime())
+                .addRuntimeResource(getGroovyPluginLocation())
+                .withPluginClassName(GROOVY2_COMPILER_PLUGIN_CLASS)
+                .build()
+    ScriptModuleLoader moduleLoader = new ScriptModuleLoader.Builder()
+            .addPluginSpec(compilerSpec)
+            .build();
+}
+
+public Path getGroovyRuntime() {
+    Path path = ClassPathUtils.findRootPathForResource("META-INF/groovy-release-info.properties", getClass().getClassLoader());
+    if (path == null) {
+        throw new IllegalStateException("coudln't find groovy-all.n.n.n.jar in the classpath.");
+    }
+    return path;
+}
+
+public Path getGroovyPluginLocation() {
+    String resourceName = ClassPathUtils.classNameToResourceName(GROOVY2_COMPILER_PLUGIN_CLASS);
+    Path path = ClassPathUtils.findRootPathForResource(resourceName, getClass().getClassLoader());
+    if (path == null) {
+        throw new IllegalStateException("coudln't find groovy2 plugin jar in the classpath.");
+    }
+    return path;
+}
+```
