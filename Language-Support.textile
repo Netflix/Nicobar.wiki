@@ -1,4 +1,4 @@
-Nicobar supports "Groovy 2":http://groovy.codehaus.org/ out of the box, with the language plugin provided by the @nicobar-groovy2@ subproject. 
+Nicobar supports "Groovy 2":http://groovy.codehaus.org/ out of the box, with the language plugin provided by the @nicobar-groovy2@ subproject. The snippet below illustrates how a script module loader must be initialized to support Groovy 2. Note, that the code relies on discovering specific resources from the groovy 2 jars, which are expected to be on the application's classpath.
 
 ```java
 
