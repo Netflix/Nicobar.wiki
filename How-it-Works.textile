@@ -14,7 +14,7 @@ The "ScriptArchive":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar
 
 Script archives can also contain compiled .class files, which would be faithfully loaded into the runtime module's class loader.
 
-Nicobar comes out of the box with three kinds of script archives: A "SingleFileScriptArchive":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/SingleFileScriptArchive.html which can be pointed to a single source file on the system, a "PathScriptArchive":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/PathScriptArchive.html which is a directory containing script resources, and a "JarScriptArchive":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/JarScriptArchive.html which is a jar file containing script resources, can be created fro
+Nicobar comes out of the box with three kinds of script archives: A "SingleFileScriptArchive":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/SingleFileScriptArchive.html which can be pointed to a single source file on the system, a "PathScriptArchive":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/PathScriptArchive.html which is a directory containing script resources, and a "JarScriptArchive":http://netflix.github.io/Nicobar/javadoc/com/netflix/nicobar/core/archive/JarScriptArchive.html which is a jar file containing script resources, can be created from.
 
 h2. Script Compiler Plugins
 
